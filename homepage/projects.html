@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - My Portfolio</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">MyPortfolio</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container py-5">
+        <h1 class="mb-5">My Projects</h1>
+
+        <!-- Filter Buttons -->
+        <div class="mb-4">
+            <button class="btn btn-outline-primary filter-btn" data-filter="all">All</button>
+            <button class="btn btn-outline-primary filter-btn" data-filter="web">Web</button>
+            <button class="btn btn-outline-primary filter-btn" data-filter="algorithm">Algorithm</button>
+            <button class="btn btn-outline-primary filter-btn" data-filter="database">Database</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="row" id="projectsContainer">
+            <!-- Project 1 -->
+            <div class="col-md-6 mb-4 project-card" data-category="web">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="Trivia Quiz">
+                    <div class="card-body">
+                        <h5 class="card-title">Trivia Quiz Application</h5>
+                        <p class="card-text">Interactive web-based trivia game with multiple choice and free response questions. Built with HTML, CSS, and JavaScript.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-md-6 mb-4 project-card" data-category="algorithm">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="Sorting Algorithms">
+                    <div class="card-body">
+                        <h5 class="card-title">Sorting Algorithm Analysis</h5>
+                        <p class="card-text">Analyzed and identified bubble sort, selection sort, and merge sort algorithms by performance characteristics.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-md-6 mb-4 project-card" data-category="algorithm">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="Hash Table Spell Checker">
+                    <div class="card-body">
+                        <h5 class="card-title">Hash Table Spell Checker</h5>
+                        <p class="card-text">Implemented a spell checker using hash tables with optimal bucket distribution for efficient dictionary lookups.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="col-md-6 mb-4 project-card" data-category="database">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="DNA Profiling">
+                    <div class="card-body">
+                        <h5 class="card-title">DNA STR Profiling</h5>
+                        <p class="card-text">DNA profiling system that matches individuals based on STR sequences using CSV data and pattern matching algorithms.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="col-md-6 mb-4 project-card" data-category="web">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="Image Filter">
+                    <div class="card-body">
+                        <h5 class="card-title">Image Filter Application</h5>
+                        <p class="card-text">Image processing application supporting grayscale, sepia, reflection, and blur filters for BMP format images.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="col-md-6 mb-4 project-card" data-category="algorithm">
+                <div class="card shadow-sm">
+                    <img src="https://via.placeholder.com/500x300" class="card-img-top" alt="JPEG Recovery">
+                    <div class="card-body">
+                        <h5 class="card-title">JPEG File Recovery</h5>
+                        <p class="card-text">Forensic utility that recovers JPEG images from memory dumps by identifying and extracting valid JPEG signatures and blocks.</p>
+                        <a href="#" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+            <button id="themeToggle" class="btn btn-sm btn-light">Toggle Dark Mode</button>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.3/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

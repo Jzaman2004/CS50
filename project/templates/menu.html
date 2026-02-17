@@ -1,0 +1,39 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="card">
+    <h2>Menu</h2>
+    <ul>
+        {% for item in items %}
+            <li>{{ item["item_name"] }} - ${{ "%.2f"|format(item["price"]) }} ({{ item["category"] }})</li>
+        {% endfor %}
+    </ul>
+</div>
+<div class="card">
+    <h3>Create Order</h3>
+    <form method="post" action="/orders/add">
+        <select name="item_id" required>
+            <option value="" disabled selected>Select item</option>
+            {% for item in items %}
+                <option value="{{ item["id"] }}">{{ item["item_name"] }} (${{ "%.2f"|format(item["price"]) }})</option>
+            {% endfor %}
+        </select>
+        <input name="quantity" type="number" min="1" value="1" required>
+        <input name="table_number" type="number" min="1" placeholder="Table #">
+        <label>
+            <input name="is_takeout" type="checkbox"> Takeout
+        </label>
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+<div class="card">
+    <h3>Add Menu Item</h3>
+    <form method="post" action="/menu">
+        <input name="item_name" placeholder="Item name">
+        <input name="price" placeholder="Price">
+        <input name="category" placeholder="Category">
+        <input name="stock" placeholder="Stock">
+        <button type="submit">Add</button>
+    </form>
+</div>
+{% endblock %}

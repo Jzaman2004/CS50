@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="card">
+    <h2>Kitchen Queue</h2>
+    <ul>
+        {% for order in orders %}
+            <li>
+                Order #{{ order["id"] }} -
+                Status: <span data-status="{{ order["status"] }}"></span>
+                Table: {{ order["table_number"] or "Takeout" }}
+                <form method="post" action="/orders/{{ order["id"] }}/delete" style="display:inline">
+                    <button type="submit">Remove</button>
+                </form>
+            </li>
+        {% else %}
+            <li>No active orders.</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

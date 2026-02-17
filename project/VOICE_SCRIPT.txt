@@ -1,0 +1,29 @@
+RestoSim demo script (about 2 to 3 minutes)
+
+Hi, I am [YOUR NAME], and this is my CS50x 2026 final project, RestoSim.
+It is a restaurant order simulation that models how orders move from the menu to the kitchen queue.
+I built it with Flask and SQLite to keep the system lightweight and easy to run.
+
+Let me walk through the app.
+First, the Home page introduces the goal of the simulation.
+Next, I will open the Menu page.
+Here I can view the current menu items and create a new order.
+I select an item, choose a quantity, and optionally mark it as takeout.
+Then I place the order.
+
+Now I will open the Orders page.
+The new order appears here with its status and total.
+This lets the front of house track what has been submitted.
+
+Next, I open the Kitchen page.
+This shows the same orders in a queue view, which simulates what the kitchen staff sees.
+From either Orders or Kitchen, I can remove an order to simulate cancellation or completion.
+You can see the order disappear from the list right away.
+
+Behind the scenes, the database stores menu items, orders, and order line items.
+When I add or remove orders, the tables update so the simulation stays consistent.
+
+This project demonstrates order flow, queue visibility, and basic inventory checks.
+Future improvements include multi-item carts, prep time estimates, and analytics for popular items.
+
+That is RestoSim. Thanks for watching.

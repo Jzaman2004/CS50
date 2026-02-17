@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trivia Quiz</h1>
+
+        <!-- Part 1: Multiple Choice Question -->
+        <div class="question-section">
+            <h3>Part 1: Multiple Choice</h3>
+            <h3>What is the capital of France?</h3>
+            <div class="buttons-container">
+                <button class="answer-btn" data-answer="incorrect">Berlin</button>
+                <button class="answer-btn" data-answer="incorrect">London</button>
+                <button class="answer-btn" data-answer="correct">Paris</button>
+                <button class="answer-btn" data-answer="incorrect">Madrid</button>
+            </div>
+            <div id="feedback1" class="feedback"></div>
+        </div>
+
+        <!-- Part 2: Free Response Question -->
+        <div class="question-section">
+            <h3>Part 2: Free Response</h3>
+            <h3>What year did the Titanic sink?</h3>
+            <div class="response-container">
+                <input type="text" id="response" placeholder="Enter year">
+                <button id="submit-btn">Submit Answer</button>
+            </div>
+            <div id="feedback2" class="feedback"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
